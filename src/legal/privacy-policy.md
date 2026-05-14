@@ -3,8 +3,6 @@ sidebarDepth: 0
 ---
 # Privacy Policy
 
-## English
-
 1→10, Inc. ("we", "us", or "our") has established the following privacy policy regarding the handling of user information, including personal information, in "ZIG SIM" (the "App") provided by us. We build a framework for protecting personal information and promote its protection by ensuring that all employees recognize the importance of and are committed to protecting personal information.
 
 ### Article 1 – Privacy Information
@@ -74,8 +72,6 @@ For inquiries regarding this Privacy Policy, please contact us at:
 - Email: contact@1-10.com
 
 ---
-
-## 日本語
 
 株式会社ワントゥーテン（以下「当社」といいます）は、当社が提供する「ZIG SIM」（以下「本アプリ」といいます）における、ユーザーについての個人情報を含む利用者情報の取り扱いについて、以下のとおり個人情報保護方針を定め、個人情報保護の仕組みを構築し、全従業員に個人情報保護の重要性の認識と取組みを徹底させることにより、個人情報の保護を推進いたします。
 
