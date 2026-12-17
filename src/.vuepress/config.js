@@ -1,4 +1,4 @@
-const url = "https://1-10.github.io/zigsim/";
+const url = "https://1-10.github.io/ZIGSIM_docs/";
 const title = "ZIG SIM by 1→10 #ZIGSIM";
 const image = "zigsim-ogp.png";
 const description = "ZIG SIM is an application to develop prototypes utilizing sensors on smartphones.";
@@ -6,7 +6,7 @@ const sitename = "ZIG SIM by 1→10 #ZIGSIM";
 
 module.exports = {
   title: title,
-  base: '/zigsim/',
+  base: '/ZIGSIM_docs/',
   dest: '../docs',
   description: 'ZIG SIM is an application to develop prototypes utilizing sensors on smartphones.',
   head: [
