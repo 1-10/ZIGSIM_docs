@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "cd src && vuepress dev",
-    "build": "cd src && vuepress build",
+    "start": "export NODE_OPTIONS=--openssl-legacy-provider && cd src && vuepress dev",
+    "build": "export NODE_OPTIONS=--openssl-legacy-provider && cd src && vuepress build",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
